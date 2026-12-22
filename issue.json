@@ -1,36 +1,244 @@
 {
-"date_iso":"2026-12-21",
-"annotation":"Нефть завершила неделю ростом около 5–6%: Иран, по данным Reuters, поразил не менее восьми танкеров за сутки — максимум с февраля, а Goldman Sachs ждёт высоких фрахтовых ставок, пока идёт война. Хуситы заявили об ударах по саудовским НПЗ и газоперерабатывающему заводу Хавия — это риск для этана, СУГ и полиолефинов Залива. Китай и Индия требуют «выходных» оговорок в годовых контрактах на нефть Залива на 2027 г. В России выплаты демпфера НПЗ достигли рекордных $24,6 млрд на фоне работы переработки примерно на половине мощности.",
-"regions_line":"Китай · ЛатАм · Африка · MENA + ЕС/США",
-"ticker":[
-{"k":"Brent","v":"~$90","d":"▲ около +5–6% за неделю, максимум с 8 декабря","dir":"up","pub_date":"2026-12-19"},
-{"k":"Ормуз","v":"риск высокий","d":"▲ Иран эскалирует атаки на танкеры в районе пролива","dir":"up","pub_date":"2026-12-19"}
-],
-"sections":[
-{"id":"urgent","items":[
-{"impact":"hi","dirs":["Риск предложения ↑","Сырьё Залива ↑"],"update":true,"pub_date":"2026-12-18","event_date":"2026-12-18","title":"Хуситы заявили об ударах по НПЗ и электростанциям в Эр-Рияде и Джазане и по газоперерабатывающему заводу Хавия","why":"Хавия — источник газового сырья Саудовской Аравии (этан, СУГ), от него зависят саудовские полиолефины и метанол. Эр-Рияд подтвердил лишь атаку на электрораспределительную станцию в Джазане; ущерб НПЗ и Хавии не подтверждён, срыва добычи и экспорта нет. Заявление хуситов независимо не проверено.","regions":["MENA","Саудовская Аравия"],"products":["СУГ","Этан","Полиолефины"],"source_name":"Oilprice.com","source_url":"https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html"}
-]},
-{"id":"geo","items":[
-{"impact":"hi","dirs":["Фрахт ↑","Логистика ↑"],"update":true,"pub_date":"2026-12-18","event_date":"2026-12-17","title":"Иран за сутки поразил не менее восьми танкеров — максимум с февраля; Goldman ждёт высоких фрахтовых ставок, пока идёт война","why":"По данным Reuters, шесть из восьми судов — сырьевозы; два поражены дронами у побережья Ирака, два — у хабов перевалки в ОАЭ и Омане. Экспорт Ближнего Востока в ноябре — около 80% довоенного уровня; Goldman ждёт частичной нормализации ставок лишь в 2027 г.","regions":["MENA","Залив"],"products":["Нефть","Нафта","СУГ"],"source_name":"Oilprice.com","source_url":"https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Warns-of-Prolonged-Pain-for-Oil-Shippers.html"},
-{"impact":"med","dirs":["Спрос Азии ↓","Контрактный риск ↑"],"update":false,"pub_date":"2026-12-18","title":"Китай и Индия просят «выходные» оговорки в годовых контрактах на нефть Залива на 2027 г.","why":"За две недели до конца года многие покупатели не подписали контракты (до войны закрывали к октябрю): хотят права отказа без штрафа, а часть поставщиков требует компенсаций за недопоставки 2026 г. Импорт Китая из региона в 2026 г. ниже 4 млн барр./сут. — минимум с 2018 г.; закупки Индии за 11 месяцев упали на 13,6%.","regions":["Китай","Индия","MENA"],"products":["Нефть","Нафта"],"source_name":"Oilprice.com (по Reuters)","source_url":"https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html"},
-{"impact":"watch","dirs":["Предложение ↓"],"update":false,"pub_date":"2026-12-18","title":"Иран: из-за нехватки газа промышленные парки остаются без электричества до трёх дней в неделю","why":"По Reuters, из ~787 млн м³/сут добычи 574 млн м³ идёт на дома и малый бизнес; после мартовских ударов по South Pars выбыло около 230 млн м³/сут, полное восстановление, по оценке FGE, — к концу 2028 г. Прямого упоминания карбамида и метанола в материале нет — риск для иранского выпуска оценочный.","regions":["MENA","Иран"],"products":["Карбамид","Метанол"],"source_name":"Oilprice.com","source_url":"https://oilprice.com/Latest-Energy-News/World-News/Irans-Factories-Lose-Power-as-Gas-Shortages-Worsen.html"}
-]},
-{"id":"capacity","items":[]},
-{"id":"reg","items":[]},
-{"id":"energy","items":[
-{"impact":"med","dirs":["Цена нефти ↑","Фидсток ↑"],"update":true,"pub_date":"2026-12-18","title":"Прогнозы по нефти на 2027 г. расходятся: ICICI видит Brent $80–90 при профиците лишь ~0,8 млн барр./сут., Rystad — около 5 млн","why":"Экспорт Ближнего Востока в ноябре — 15,2 млн барр./сут. (84% довоенного без Ирана). Пополнение запасов и атаки на танкеры поддерживают цену — ориентир для нафты и олефинов, новый аргумент после прогнозов IEA и Morgan Stanley от 10–14.12.","regions":["Мир"],"products":["Нефть","Нафта","Олефины"],"source_name":"Oilprice.com","source_url":"https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html"},
-{"impact":"watch","dirs":["Операционный риск"],"update":false,"pub_date":"2026-12-18","title":"Кибератака нарушила часть операций Orlen в Польше, Чехии и Литве","why":"На несколько часов остановилась торговля газом на Польской бирже электроэнергии, были сбои на АЗС и в оптовых продажах топлива; заводы и электростанции работали, ИТ-системы восстанавливаются. Химические активы группы (Unipetrol, Anwil, Basell) в материале не названы, влияния на химию не заявлено.","regions":["Европа"],"products":["Топливо","Газ"],"source_name":"Oilprice.com","source_url":"https://oilprice.com/Latest-Energy-News/World-News/Cyber-Attack-Hits-Orlens-Operations-in-Three-European-Countries.html"}
-]},
-{"id":"ru","items":[
-{"impact":"med","dirs":["Переработка ↓","Бюджет ↑"],"update":true,"pub_date":"2026-12-18","title":"Выплаты демпфера российским НПЗ достигли рекордных $24,6 млрд (2,04 трлн руб.) за январь–ноябрь 2026 г.","why":"В 2,3 раза больше, чем за весь 2025 г. ($10,6 млрд, по расчётам Reuters). НПЗ работают примерно на половине номинальной мощности, около 10 из 35 крупных остановлены — это ограничивает сырьё для нефтехимии.","regions":["Россия"],"products":["Топливо","Нефтехимия"],"source_name":"Oilprice.com (по Reuters)","source_url":"https://oilprice.com/Latest-Energy-News/World-News/Russias-Subsidies-for-Fuel-Producers-Double-to-Record-High.html"}
-]}
-],
-"regions_cards":[
-{"name":"Китай","bullets":[{"text":"Китай и Индия добиваются «выходных» оговорок в годовых контрактах на нефть Залива на 2027 г.; импорт Китая из региона в 2026 г. ниже 4 млн барр./сут. — минимум с 2018 г.","url":"https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html","pub_date":"2026-12-18"}]},
-{"name":"ЛатАм","bullets":[]},
-{"name":"Африка","bullets":[]},
-{"name":"MENA","bullets":[{"text":"Хуситы заявили об ударах по саудовским НПЗ и ГПЗ Хавия; Эр-Рияд подтвердил лишь атаку на электростанцию в Джазане.","url":"https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html","pub_date":"2026-12-18"}]},
-{"name":"Европа","bullets":[{"text":"Кибератака на Orlen на время нарушила торговлю газом и розничные продажи топлива в Польше, Чехии и Литве; производство не останавливалось.","url":"https://oilprice.com/Latest-Energy-News/World-News/Cyber-Attack-Hits-Orlens-Operations-in-Three-European-Countries.html","pub_date":"2026-12-18"}]},
-{"name":"Сев. Америка","bullets":[]}
-]
+ "date_iso": "2026-12-22",
+ "annotation": "Хуситы продолжают бить по саудовской энергетике на Красном море: после НПЗ и газового завода под удар попал порт Джазан, Brent держится около $90. Эскалация в Заливе не затихает — дроны поражают танкеры у Ирака и в районе Ормуза, сохраняя премию за риск для нафты и фрахта. Газ в Европе опустился к минимуму с конца августа на рекордном притоке СПГ, а Китай почти полностью переходит на американский этан из-за нехватки сырья из Залива.",
+ "regions_line": "Китай · ЛатАм · Африка · MENA + ЕС/США",
+ "ticker": [
+  {
+   "k": "Brent",
+   "v": "~$90,5",
+   "d": "▲ +$7 от минимума 15.12",
+   "dir": "up",
+   "pub_date": "2026-12-21"
+  },
+  {
+   "k": "TTF",
+   "v": "€67,95/МВт·ч",
+   "d": "▼ −5,2% за день, минимум с конца августа",
+   "dir": "down",
+   "pub_date": "2026-12-21"
+  },
+  {
+   "k": "Ормуз",
+   "v": "Ограничено",
+   "d": "→ атаки на суда почти ежедневно, экспорт через Фуджейру",
+   "dir": "up",
+   "pub_date": "2026-12-21"
+  },
+  {
+   "k": "Красное море",
+   "v": "Эскалация",
+   "d": "▲ удары хуситов по Джазану и НПЗ",
+   "dir": "up",
+   "pub_date": "2026-12-21"
+  }
+ ],
+ "sections": [
+  {
+   "id": "urgent",
+   "items": [
+    {
+     "impact": "hi",
+     "dirs": [
+      "Логистика ↓"
+     ],
+     "update": true,
+     "pub_date": "2026-12-21",
+     "title": "Хуситы поразили порт Джазан на Красном море: пожар на причале, погиб один рабочий",
+     "why": "Удар по промпорту, питающему саудовский НПЗ- и нефтехимический кластер, — второй после Ормуза экспортный маршрут КСА; растут риски для фрахта и поставок.",
+     "regions": [
+      "MENA"
+     ],
+     "products": [
+      "Нефть",
+      "Нефтехимия"
+     ],
+     "source_name": "OilPrice",
+     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Hit-Saudi-Red-Sea-Port-as-Attacks-Intensify.html",
+     "event_date": "2026-12-20"
+    },
+    {
+     "impact": "med",
+     "dirs": [
+      "Риск ↑"
+     ],
+     "update": true,
+     "pub_date": "2026-12-21",
+     "title": "Дроны поразили два танкера у Ирака и балкер в Ормузе",
+     "why": "Ирак вывозит почти всю нефть через Ормуз; эскалация повышает фрахт и страховку в Заливе.",
+     "regions": [
+      "MENA"
+     ],
+     "products": [
+      "Нефть",
+      "Нафта"
+     ],
+     "source_name": "OilPrice",
+     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+     "event_date": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "items": [
+    {
+     "impact": "med",
+     "dirs": [
+      "Сырьё ↔"
+     ],
+     "update": false,
+     "pub_date": "2026-12-21",
+     "title": "Война с Ираном довела зависимость Китая от американского этана почти до 100% импорта",
+     "why": "Нехватка нафты и СУГ из Залива переводит китайские заводы на этан США (импорт янв–ноя ~9,2 млн т, +80%), перестраивая потоки этилена и полиолефинов.",
+     "regions": [
+      "Китай",
+      "США"
+     ],
+     "products": [
+      "Этан",
+      "Этилен"
+     ],
+     "source_name": "OilPrice",
+     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Deepens-Chinas-Dependence-on-US-Ethane.html"
+    }
+   ]
+  },
+  {
+   "id": "capacity",
+   "items": []
+  },
+  {
+   "id": "reg",
+   "items": []
+  },
+  {
+   "id": "energy",
+   "items": [
+    {
+     "impact": "med",
+     "dirs": [
+      "Цена ↑"
+     ],
+     "update": true,
+     "pub_date": "2026-12-20",
+     "title": "Нефть растёт на новых хуситских атаках по саудовским НПЗ: Brent ~$90,6",
+     "why": "Премия за риск сохраняется несмотря на прогнозы профицита; сырьевой фон для нафты и олефинов волатилен.",
+     "regions": [
+      "MENA"
+     ],
+     "products": [
+      "Brent",
+      "Нафта"
+     ],
+     "source_name": "OilPrice",
+     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Houthis-Target-Saudi-Refineries-Again.html"
+    },
+    {
+     "impact": "med",
+     "dirs": [
+      "Издержки ↓"
+     ],
+     "update": true,
+     "pub_date": "2026-12-21",
+     "title": "TTF упал на 5% до €67,95/МВт·ч — минимум с конца августа — на рекордном притоке СПГ",
+     "why": "Дешевеет газ как сырьё для европейских аммиака, карбамида, хлор-щёлочи; запасы ЕС 55,7%, ниже нормы.",
+     "regions": [
+      "Европа"
+     ],
+     "products": [
+      "Газ",
+      "Аммиак",
+      "Карбамид"
+     ],
+     "source_name": "OilPrice",
+     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html"
+    },
+    {
+     "impact": "watch",
+     "dirs": [
+      "Цена ↔"
+     ],
+     "update": false,
+     "pub_date": "2026-12-21",
+     "title": "Goldman: Brent упал на ~$30 с октября и ниже справедливой стоимости, риск смещён вверх",
+     "why": "Банк ждёт профицита ~2 млн б/с в 2027 г., но считает рынок слишком уверенным в скором конце войны.",
+     "regions": [
+      "Мир"
+     ],
+     "products": [
+      "Нефть",
+      "Нафта"
+     ],
+     "source_name": "OilPrice",
+     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html"
+    }
+   ]
+  },
+  {
+   "id": "ru",
+   "items": [
+    {
+     "impact": "watch",
+     "dirs": [],
+     "update": true,
+     "pub_date": "2026-12-19",
+     "event_date": "2026-12-18",
+     "title": "AkzoNobel завершила продажу российских дочерних компаний и ушла с рынка РФ",
+     "why": "После отмены временного управления сделка закрыта; покупатель и цена не раскрыты, меняется владелец брендов Dulux, Pinotex, Hammerite.",
+     "regions": [
+      "РФ"
+     ],
+     "products": [
+      "ЛКМ"
+     ],
+     "source_name": "Moscow Times",
+     "source_url": "https://ru.themoscowtimes.com/2026/12/19/niderlandskoy-kompanii-akzonobel-pozvolili-prodat-aktivy-v-rossii-posle-togo-kak-a814671"
+    }
+   ]
+  }
+ ],
+ "regions_cards": [
+  {
+   "name": "Китай",
+   "bullets": [
+    {
+     "text": "Зависимость от американского этана близка к 100% импорта этана на фоне нехватки нафты и СУГ из Залива.",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Deepens-Chinas-Dependence-on-US-Ethane.html",
+     "pub_date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "name": "ЛатАм",
+   "bullets": []
+  },
+  {
+   "name": "Африка",
+   "bullets": []
+  },
+  {
+   "name": "MENA",
+   "bullets": [
+    {
+     "text": "Хуситы бьют по саудовским НПЗ и порту Джазан; Иран атакует танкеры в Заливе.",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Hit-Saudi-Red-Sea-Port-as-Attacks-Intensify.html",
+     "pub_date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "name": "Европа",
+   "bullets": [
+    {
+     "text": "TTF на минимуме с конца августа при рекордном декабрьском импорте СПГ; запасы ЕС 55,7%.",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html",
+     "pub_date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "name": "Сев. Америка",
+   "bullets": []
+  }
+ ]
 }

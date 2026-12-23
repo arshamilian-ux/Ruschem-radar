@@ -1,35 +1,35 @@
 {
- "date_iso": "2026-12-22",
- "annotation": "Хуситы продолжают бить по саудовской энергетике на Красном море: после НПЗ и газового завода под удар попал порт Джазан, Brent держится около $90. Эскалация в Заливе не затихает — дроны поражают танкеры у Ирака и в районе Ормуза, сохраняя премию за риск для нафты и фрахта. Газ в Европе опустился к минимуму с конца августа на рекордном притоке СПГ, а Китай почти полностью переходит на американский этан из-за нехватки сырья из Залива.",
+ "date_iso": "2026-12-23",
+ "annotation": "Напряжённость вокруг Ормуза нарастает: Иран заявил о новых подрывах танкеров на минах, а удар по судну у Сохара бьёт по запасному маршруту экспорта через Оман. Поток нефти через пролив, по данным Vortexa, упал примерно до 60% от довоенного, а Brent вплотную подошёл к $94 на предрождественском ралли. Для химии это поддержка цен на нафту, метанол и азотные удобрения Залива. Китай при этом продлил на пять лет антидемпинговые пошлины на каучук EPDM.",
  "regions_line": "Китай · ЛатАм · Африка · MENA + ЕС/США",
  "ticker": [
   {
    "k": "Brent",
-   "v": "~$90,5",
-   "d": "▲ +$7 от минимума 15.12",
+   "v": "~$94",
+   "d": "▲ +3,6% за сутки, пятый день роста",
    "dir": "up",
-   "pub_date": "2026-12-21"
+   "pub_date": "2026-12-22"
   },
   {
    "k": "TTF",
-   "v": "€67,95/МВт·ч",
-   "d": "▼ −5,2% за день, минимум с конца августа",
+   "v": "€68,9/МВт·ч",
+   "d": "▼ около минимума с конца августа; хранилища ЕС 55,5%",
    "dir": "down",
-   "pub_date": "2026-12-21"
+   "pub_date": "2026-12-22"
   },
   {
    "k": "Ормуз",
-   "v": "Ограничено",
-   "d": "→ атаки на суда почти ежедневно, экспорт через Фуджейру",
+   "v": "~60% от довоенного",
+   "d": "▼ поток сырой нефти 8,6 млн барр./сут",
    "dir": "up",
-   "pub_date": "2026-12-21"
+   "pub_date": "2026-12-22"
   },
   {
    "k": "Красное море",
-   "v": "Эскалация",
-   "d": "▲ удары хуситов по Джазану и НПЗ",
+   "v": "Высокий риск",
+   "d": "→ хуситы бьют по саудовским портам",
    "dir": "up",
-   "pub_date": "2026-12-21"
+   "pub_date": "2026-12-22"
   }
  ],
  "sections": [
@@ -39,42 +39,24 @@
     {
      "impact": "hi",
      "dirs": [
-      "Логистика ↓"
-     ],
-     "update": true,
-     "pub_date": "2026-12-21",
-     "title": "Хуситы поразили порт Джазан на Красном море: пожар на причале, погиб один рабочий",
-     "why": "Удар по промпорту, питающему саудовский НПЗ- и нефтехимический кластер, — второй после Ормуза экспортный маршрут КСА; растут риски для фрахта и поставок.",
-     "regions": [
-      "MENA"
-     ],
-     "products": [
-      "Нефть",
-      "Нефтехимия"
-     ],
-     "source_name": "OilPrice",
-     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Hit-Saudi-Red-Sea-Port-as-Attacks-Intensify.html",
-     "event_date": "2026-12-20"
-    },
-    {
-     "impact": "med",
-     "dirs": [
+      "Логистика ↓",
       "Риск ↑"
      ],
      "update": true,
-     "pub_date": "2026-12-21",
-     "title": "Дроны поразили два танкера у Ирака и балкер в Ормузе",
-     "why": "Ирак вывозит почти всю нефть через Ормуз; эскалация повышает фрахт и страховку в Заливе.",
+     "pub_date": "2026-12-22",
+     "title": "Иран заявил о подрыве ещё двух танкеров на минах в Ормузе; UKMTO сообщает об ударе по судну у Сохара",
+     "why": "Сохар и Фуджейра — запасной маршрут вывоза нефти, нафты, метанола и карбамида из Залива; удары по ним лишают рынок обхода Ормуза и поддерживают цены и фрахт. Заявления КСИР не подтверждены.",
      "regions": [
       "MENA"
      ],
      "products": [
-      "Нефть",
-      "Нафта"
+      "Нафта",
+      "Метанол",
+      "Карбамид"
      ],
      "source_name": "OilPrice",
-     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
-     "event_date": "2026-12-20"
+     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
+     "event_date": "2026-12-22"
     }
    ]
   },
@@ -82,24 +64,25 @@
    "id": "geo",
    "items": [
     {
-     "impact": "med",
+     "impact": "hi",
      "dirs": [
-      "Сырьё ↔"
+      "Логистика ↓"
      ],
-     "update": false,
-     "pub_date": "2026-12-21",
-     "title": "Война с Ираном довела зависимость Китая от американского этана почти до 100% импорта",
-     "why": "Нехватка нафты и СУГ из Залива переводит китайские заводы на этан США (импорт янв–ноя ~9,2 млн т, +80%), перестраивая потоки этилена и полиолефинов.",
+     "update": true,
+     "pub_date": "2026-12-22",
+     "title": "Поток нефти через Ормуз упал до ~8,6 млн барр./сут (≈60% довоенного) против ~85% в октябре",
+     "why": "Ухудшение логистики с октября держит премию на нефтехимическое сырьё и удобрения Залива (карбамид, сера, метанол, полиолефины); сбои могут тянуться в 2027 г.",
      "regions": [
-      "Китай",
-      "США"
+      "MENA",
+      "Азия"
      ],
      "products": [
-      "Этан",
-      "Этилен"
+      "Нафта",
+      "Карбамид",
+      "Метанол"
      ],
      "source_name": "OilPrice",
-     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Deepens-Chinas-Dependence-on-US-Ethane.html"
+     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/RBC-Challenges-2027-Oil-Glut-Forecasts-and-Warns-of-120-Crude.html"
     }
    ]
   },
@@ -109,68 +92,52 @@
   },
   {
    "id": "reg",
-   "items": []
+   "items": [
+    {
+     "impact": "watch",
+     "dirs": [
+      "Торговые барьеры"
+     ],
+     "update": false,
+     "pub_date": "2026-12-19",
+     "title": "Китай продлил на 5 лет антидемпинговые пошлины на каучук EPDM из США, ЕС и Южной Кореи",
+     "why": "Ставки сохранены (для США свыше 200%): внутренний рынок каучуков Китая остаётся закрытым для импорта, это фон по рынку синтетических каучуков.",
+     "regions": [
+      "Китай",
+      "США",
+      "ЕС"
+     ],
+     "products": [
+      "EPDM",
+      "Каучуки"
+     ],
+     "source_name": "SCMP",
+     "source_url": "https://scmp.com/economy/global-economy/article/3378708/china-extend-anti-dumping-duties-synthetic-rubber-us-eu-korea-5-years",
+     "event_date": "2026-12-20"
+    }
+   ]
   },
   {
    "id": "energy",
    "items": [
     {
-     "impact": "med",
-     "dirs": [
-      "Цена ↑"
-     ],
-     "update": true,
-     "pub_date": "2026-12-20",
-     "title": "Нефть растёт на новых хуситских атаках по саудовским НПЗ: Brent ~$90,6",
-     "why": "Премия за риск сохраняется несмотря на прогнозы профицита; сырьевой фон для нафты и олефинов волатилен.",
-     "regions": [
-      "MENA"
-     ],
-     "products": [
-      "Brent",
-      "Нафта"
-     ],
-     "source_name": "OilPrice",
-     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Houthis-Target-Saudi-Refineries-Again.html"
-    },
-    {
-     "impact": "med",
-     "dirs": [
-      "Издержки ↓"
-     ],
-     "update": true,
-     "pub_date": "2026-12-21",
-     "title": "TTF упал на 5% до €67,95/МВт·ч — минимум с конца августа — на рекордном притоке СПГ",
-     "why": "Дешевеет газ как сырьё для европейских аммиака, карбамида, хлор-щёлочи; запасы ЕС 55,7%, ниже нормы.",
-     "regions": [
-      "Европа"
-     ],
-     "products": [
-      "Газ",
-      "Аммиак",
-      "Карбамид"
-     ],
-     "source_name": "OilPrice",
-     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html"
-    },
-    {
      "impact": "watch",
      "dirs": [
-      "Цена ↔"
+      "Газ ↔"
      ],
      "update": false,
-     "pub_date": "2026-12-21",
-     "title": "Goldman: Brent упал на ~$30 с октября и ниже справедливой стоимости, риск смещён вверх",
-     "why": "Банк ждёт профицита ~2 млн б/с в 2027 г., но считает рынок слишком уверенным в скором конце войны.",
+     "pub_date": "2026-12-22",
+     "title": "QatarEnergy подписала с KOGAS поставки до 2 млн т/год СПГ на 3 года с 2028 г.",
+     "why": "Катар наращивает портфельные поставки, в т. ч. из США, не завися от Ормуза; фон для баланса газа и азотной химии.",
      "regions": [
-      "Мир"
+      "MENA",
+      "Азия"
      ],
      "products": [
-      "Нефть",
-      "Нафта"
+      "СПГ"
      ],
      "source_name": "OilPrice",
-     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html"
+     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signs-LNG-Supply-Deal-with-South-Koreas-KOGAS.html"
     }
    ]
   },
@@ -178,21 +145,23 @@
    "id": "ru",
    "items": [
     {
-     "impact": "watch",
-     "dirs": [],
-     "update": true,
-     "pub_date": "2026-12-19",
-     "event_date": "2026-12-18",
-     "title": "AkzoNobel завершила продажу российских дочерних компаний и ушла с рынка РФ",
-     "why": "После отмены временного управления сделка закрыта; покупатель и цена не раскрыты, меняется владелец брендов Dulux, Pinotex, Hammerite.",
+     "impact": "med",
+     "dirs": [
+      "Экспорт ↔"
+     ],
+     "update": false,
+     "pub_date": "2026-12-20",
+     "title": "Импорт российских удобрений в Китай за 11 мес. вырос на 29,6% до $1,9 млрд",
+     "why": "Рост за счёт калия (+32,1%, $1,79 млрд); поставки азота упали на 85,9% на фоне китайских квот — КНР остаётся ключевым рынком калия и практически закрыт для азота.",
      "regions": [
-      "РФ"
+      "Китай"
      ],
      "products": [
-      "ЛКМ"
+      "Хлористый калий",
+      "Карбамид"
      ],
-     "source_name": "Moscow Times",
-     "source_url": "https://ru.themoscowtimes.com/2026/12/19/niderlandskoy-kompanii-akzonobel-pozvolili-prodat-aktivy-v-rossii-posle-togo-kak-a814671"
+     "source_name": "ТАСС (данные таможни КНР)",
+     "source_url": "https://tass.com/economy/2238463"
     }
    ]
   }
@@ -202,26 +171,43 @@
    "name": "Китай",
    "bullets": [
     {
-     "text": "Зависимость от американского этана близка к 100% импорта этана на фоне нехватки нафты и СУГ из Залива.",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Deepens-Chinas-Dependence-on-US-Ethane.html",
-     "pub_date": "2026-12-21"
+     "text": "PetroChina вложит около $6,3 млрд в два этан- и пропан-этиленовых завода по 1 млн т/год до 2030 г. на фоне глобального избытка мощностей.",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/PetroChina-Bets-63-Billion-on-Ethylene-Despite-Global-Supply-Glut.html",
+     "pub_date": "2026-11-30"
     }
    ]
   },
   {
    "name": "ЛатАм",
-   "bullets": []
+   "bullets": [
+    {
+     "text": "Petrobras представила крупнейший за десятилетие инвестплан 2027–2031 гг. (~$122 млрд), в основном на добычу; химии в плане почти нет.",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Petrobras-Unveils-Its-Biggest-Investment-Plan-in-More-Than-a-Decade.html",
+     "pub_date": "2026-12-09"
+    }
+   ]
   },
   {
    "name": "Африка",
-   "bullets": []
+   "bullets": [
+    {
+     "text": "Dangote Group планирует до $68 млрд инвестиций в Африке, около $7,5 млрд — на расширение удобрений.",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Group-Plans-68-Billion-Expansion-in-Africa.html",
+     "pub_date": "2026-12-09"
+    },
+    {
+     "text": "Нигерия приняла FID по плавучему СПГ на $2,5 млрд (1,5 млн т СПГ и 300 тыс. т NGL в год); первый газ — 2 кв. 2031.",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Bets-25-Billion-on-Turning-Wasted-Gas-Into-Exports.html",
+     "pub_date": "2026-12-22"
+    }
+   ]
   },
   {
    "name": "MENA",
    "bullets": [
     {
-     "text": "Хуситы бьют по саудовским НПЗ и порту Джазан; Иран атакует танкеры в Заливе.",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Hit-Saudi-Red-Sea-Port-as-Attacks-Intensify.html",
+     "text": "Хуситы и Иран продолжают атаки на саудовскую энергетику и танкеры; экспорт нефти КСА в октябре — максимум за 8 месяцев (6,27 млн барр./сут).",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
      "pub_date": "2026-12-21"
     }
    ]
@@ -230,15 +216,21 @@
    "name": "Европа",
    "bullets": [
     {
-     "text": "TTF на минимуме с конца августа при рекордном декабрьском импорте СПГ; запасы ЕС 55,7%.",
+     "text": "Газ в ЕС дешевеет на притоке СПГ, но хранилища заполнены лишь на 55–56%, цены вдвое выше прошлогодних.",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html",
-     "pub_date": "2026-12-21"
+     "pub_date": "2026-12-22"
     }
    ]
   },
   {
    "name": "Сев. Америка",
-   "bullets": []
+   "bullets": [
+    {
+     "text": "TotalEnergies вошла в расширение Rio Grande LNG (3 линии по 6 млн т/год), FID — во 2 пол. 2027 г.",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/TotalEnergies-Bets-on-US-LNG-Exports-with-Rio-Grande-Expansion.html",
+     "pub_date": "2026-12-18"
+    }
+   ]
   }
  ]
 }

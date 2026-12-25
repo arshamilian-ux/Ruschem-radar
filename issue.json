@@ -1,35 +1,28 @@
 {
- "date_iso": "2026-12-24",
- "annotation": "Удары по судам у Ормуза не прекращаются: поражены два СПГ-танкера, включая катарский Al Shamal, а QatarEnergy продлила форс-мажор по СПГ на 2027 год. Газ в Европе вернулся выше €70, что давит на экономику азотной химии и метанола. Правительство РФ продлило запрет на вывоз серы до 31 марта 2027 г., а Швейцария вслед за ЕС расширила санкции против российских нефтехимических и химических компаний. Германская химия ждёт тяжёлого 2027 года.",
+ "date_iso": "2026-12-25",
+ "annotation": "В рождественский день новостей немного, но Ормуз остаётся главным источником риска: у побережья Омана поражены ещё два судна, а Brent держится около $90 после слов Трампа об отсутствии немедленных ударов по Ирану. Для российского химэкспорта важнее внутренние решения: ФАС предлагает бессрочную надбавку 4% к тарифу РЖД на транспортную безопасность, а правительство продлило нулевые зерновые пошлины. Индия ввела антидемпинговые пошлины на ряд химикатов из Китая.",
  "regions_line": "Китай · ЛатАм · Африка · MENA + ЕС/США",
  "ticker": [
   {
    "k": "Brent",
-   "v": "~$90",
-   "d": "▼ откат ~3% от $93 после сигнала США об отсутствии немедленных ударов по Ирану",
+   "v": "~$90,65",
+   "d": "▼ около −3,5% за 23.12, 24.12 без заметных изменений на фоне слов Трампа об отсутствии немедленных ударов по Ирану",
    "dir": "down",
-   "pub_date": "2026-12-23"
+   "pub_date": "2026-12-24"
   },
   {
    "k": "TTF",
-   "v": "~€71/МВт·ч",
-   "d": "▲ +1,7% после ударов по СПГ-танкерам; хранилища ЕС 55,5%",
+   "v": ">€70/МВт·ч",
+   "d": "▲ выше €70 после ударов по СПГ-танкерам у Ормуза",
    "dir": "up",
-   "pub_date": "2026-12-23"
+   "pub_date": "2026-12-24"
   },
   {
    "k": "Ормуз",
    "v": "~60% от довоенного",
-   "d": "▼ рекорд: 13 судов поражено за 14–20.12",
+   "d": "▼ поток нефти ~8,6 млн б/с; 24.12 поражены ещё два судна у Омана",
    "dir": "up",
-   "pub_date": "2026-12-23"
-  },
-  {
-   "k": "Красное море",
-   "v": "Высокий риск",
-   "d": "→ последний удар хуситов — порт Джазан",
-   "dir": "up",
-   "pub_date": "2026-12-22"
+   "pub_date": "2026-12-24"
   }
  ],
  "sections": [
@@ -39,92 +32,50 @@
     {
      "impact": "hi",
      "dirs": [
-      "Газ ↑",
-      "Риск ↑"
+      "Риск ↑",
+      "Фрахт ↑"
      ],
-     "update": false,
-     "pub_date": "2026-12-23",
-     "title": "Два СПГ-танкера поражены у Ормуза — у Khor Fakkan и катарский Al Shamal; TTF выше €70",
-     "why": "Третий за две недели инцидент с катарскими СПГ-газовозами. Газ — основа себестоимости аммиака, карбамида и метанола в Европе и Азии; подтверждения даны UKMTO и оператором Nakilat.",
+     "update": true,
+     "pub_date": "2026-12-24",
+     "title": "Ещё два судна поражены у побережья Омана: у Сохара — танкер на якоре, у Шинаса — буксир; двое индийских моряков пропали",
+     "why": "Атаки продолжаются в зоне перевалки Фуджейра/Сохар, что поддерживает фрахт и страховые премии на химгрузы Залива (метанол, карбамид, полиолефины). Данные UKMTO по сводкам; детали инцидента уточняются.",
      "regions": [
       "MENA",
-      "Европа"
+      "Индия"
      ],
      "products": [
-      "СПГ",
-      "Аммиак",
-      "Карбамид",
-      "Метанол"
+      "Нефть",
+      "Химгрузы Залива"
      ],
-     "source_name": "OilPrice",
-     "source_url": "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html",
-     "event_date": "2026-12-22"
+     "source_name": "TipRanks (по UKMTO)",
+     "source_url": "https://www.tipranks.com/news/brent-falls-to-90-42-and-wti-slips-to-81-09-as-u-s-pauses-iran-strikes-despite-oman-tanker-attacks"
+    },
+    {
+     "impact": "hi",
+     "dirs": [
+      "Логистика РФ ↓",
+      "Издержки ↑"
+     ],
+     "update": false,
+     "pub_date": "2026-12-22",
+     "title": "ФАС предложила с 01.03.2027 бессрочную надбавку 4% к тарифу РЖД на транспортную безопасность",
+     "why": "Действующая 1%-я надбавка истекает 28.02.2027; по расчёту «Коммерсанта» новая даёт ~85–90 млрд руб. в год, а совокупный рост тарифа с 1 марта оценивают до ~11,8%. Проект приказа, пока не утверждён. Прямое удорожание ж/д логистики удобрений, соли и химии.",
+     "regions": [
+      "РФ"
+     ],
+     "products": [
+      "Удобрения",
+      "Соль",
+      "Химия на ж/д"
+     ],
+     "source_name": "Коммерсантъ",
+     "source_url": "https://www.kommersant.ru/doc/9206093"
     }
    ]
   },
   {
    "id": "geo",
-   "items": [
-    {
-     "impact": "med",
-     "dirs": [
-      "Логистика ↓",
-      "Фрахт ↑"
-     ],
-     "update": false,
-     "pub_date": "2026-12-23",
-     "title": "Рекорд атак у Ормуза: за 14–20.12 поражено не менее 13 судов; экспорт стран Залива упал до ~22 млн б/с",
-     "why": "По данным BBC Verify/UKMTO и Goldman, суда идут без AIS и в обход через Красное море. Для химии это устойчивый фрахтовый и страховой риск.",
-     "regions": [
-      "MENA"
-     ],
-     "products": [
-      "Нефть",
-      "Нафта",
-      "СУГ"
-     ],
-     "source_name": "OilPrice",
-     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html"
-    },
-    {
-     "impact": "med",
-     "dirs": [
-      "Спрос ↓",
-      "Затраты ↑"
-     ],
-     "update": false,
-     "pub_date": "2026-12-23",
-     "title": "Химия Германии готовится к более тяжёлому 2027 г. (ifo)",
-     "why": "Преимущество от ближневосточного кризиса размывается: дорогие энергия и сырьё, слабые экспортные ожидания; поддержка — оборонные и госинвестиции.",
-     "regions": [
-      "Европа"
-     ],
-     "products": [
-      "Базовая химия"
-     ],
-     "source_name": "OilPrice",
-     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html"
-    },
-    {
-     "impact": "watch",
-     "dirs": [
-      "Цены ↕"
-     ],
-     "update": false,
-     "pub_date": "2026-12-23",
-     "title": "DBS: блокада иранского экспорта может возобновить войну; базовый сценарий Brent $85–95",
-     "why": "Эскалация (25%) — выше $110, деэскалация (20%) — $75–85; Иран выводит топливо и нефтехимию по суше через Ирак.",
-     "regions": [
-      "MENA"
-     ],
-     "products": [
-      "Нефть",
-      "Нефтехимия"
-     ],
-     "source_name": "OilPrice",
-     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html"
-    }
-   ]
+   "items": []
   },
   {
    "id": "capacity",
@@ -134,24 +85,25 @@
    "id": "reg",
    "items": [
     {
-     "impact": "med",
+     "impact": "watch",
      "dirs": [
-      "Риск ↑"
+      "Торговые барьеры ↑"
      ],
      "update": false,
-     "pub_date": "2026-12-22",
-     "title": "Швейцария расширила санкции против РФ: 110 организаций и 16 физлиц, в списках нефтехимические активы",
-     "why": "Вслед за 22-м пакетом ЕС добавлены «Газпром нефтехим Салават», «РусХимАльянс», «ТАИФ-НК» и ряд НПЗ. Для химии — риск расчётов и торговли через швейцарские дома; прямых запретов поставок нет.",
+     "pub_date": "2026-12-24",
+     "title": "Индия ввела антидемпинговые пошлины на PTBP (Китай, Тайвань), DINP (Малайзия) и хладагент R-125 (Китай)",
+     "why": "PTBP — $115/т, DINP — $111/т, R-125 — до $1 335/т, срок 5 лет. Вне периметра «Росхим», но показывает усиление торговой защиты Индии против китайской химии.",
      "regions": [
-      "Европа"
+      "Индия",
+      "Китай"
      ],
      "products": [
-      "Нефтехимия",
-      "Полимеры"
+      "PTBP",
+      "DINP",
+      "HFC-125"
      ],
-     "source_name": "Фонтанка (РИА/Прайм)",
-     "source_url": "https://www.fontanka.ru/2026/12/22/76850299/",
-     "event_date": "2026-12-21"
+     "source_name": "Business Standard",
+     "source_url": "https://www.business-standard.com/amp/finance/news/govt-imposes-anti-dumping-duties-on-mobile-covers-pcb-tools-from-china-126122400128_1.html"
     }
    ]
   },
@@ -161,40 +113,23 @@
     {
      "impact": "med",
      "dirs": [
-      "Газ ↑"
+      "Нефть ↓",
+      "Риск ↑"
      ],
-     "update": false,
-     "pub_date": "2026-12-23",
-     "title": "Woodside отгрузила первый СПГ со Scarborough; QatarEnergy продлила форс-мажор по СПГ на 2027 г.",
-     "why": "Новое предложение СПГ в АТР не компенсирует выпадение Катара на 2027 г. — значимо для газового сырья химии.",
+     "update": true,
+     "pub_date": "2026-12-24",
+     "title": "Brent снизился ~на 3,5% до ~$90 после заявления Трампа об отсутствии «немедленного плана» удара по Ирану",
+     "why": "Геополитическая премия частично уходит, но дипломатия США и Ирана в тупике, а нефть остаётся почти на 50% выше уровня начала года. Влияет на нафту, этилен и затраты на фидсток.",
      "regions": [
-      "MENA",
-      "АТР"
-     ],
-     "products": [
-      "СПГ"
-     ],
-     "source_name": "OilPrice",
-     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Woodside-Ships-First-LNG-From-125-Billion-Scarborough-Project.html"
-    },
-    {
-     "impact": "watch",
-     "dirs": [
-      "Нефть ↕"
-     ],
-     "update": false,
-     "pub_date": "2026-12-23",
-     "title": "Глава МЭА Бироль: война с Ираном изменит мировую энергетику на 25 лет",
-     "why": "МЭА ждёт профицит нефти в IV кв. 2026 и 2027 г., но снизила оценку: пополнение резервов сделает рынок теснее, чем показывает баланс.",
-     "regions": [
-      "Мир"
+      "Глобально",
+      "MENA"
      ],
      "products": [
       "Нефть",
-      "Уголь"
+      "Нафта"
      ],
-     "source_name": "OilPrice",
-     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html"
+     "source_name": "TipRanks",
+     "source_url": "https://www.tipranks.com/news/brent-falls-to-90-42-and-wti-slips-to-81-09-as-u-s-pauses-iran-strikes-despite-oman-tanker-attacks"
     }
    ]
   },
@@ -202,25 +137,43 @@
    "id": "ru",
    "items": [
     {
-     "impact": "hi",
+     "impact": "med",
      "dirs": [
-      "Предложение ↓"
+      "Агроэкспорт →"
+     ],
+     "update": false,
+     "pub_date": "2026-12-24",
+     "title": "Правительство продлило мораторий на плавающие экспортные пошлины на пшеницу, кукурузу и ячмень до 31.03.2027",
+     "why": "Нулевые пошлины остаются на I квартал 2027 г.; на подсолнечное масло и шрот — потолки 7 748 и 312 руб/т. Косвенно поддерживает доходы аграриев и спрос на удобрения и СЗР.",
+     "regions": [
+      "РФ"
+     ],
+     "products": [
+      "Зерно",
+      "Фон по удобрениям"
+     ],
+     "source_name": "ТАСС",
+     "source_url": "https://tass.ru/ekonomika/28449249"
+    },
+    {
+     "impact": "watch",
+     "dirs": [
+      "Бюджет ↓",
+      "НПЗ ↓"
      ],
      "update": false,
      "pub_date": "2026-12-23",
-     "title": "Правительство РФ продлило запрет на вывоз серы до 31 марта 2027 г.",
-     "why": "Постановление от 22.12 № 1773; сера пониженной сортности вывозится с разрешения Минпромторга. Сера — сырьё для серной кислоты и фосфорных удобрений.",
+     "title": "Нефтегазовые доходы РФ в 2026 г. — 7,94 трлн руб. (−6% г/г), ~1 трлн ниже плана; демпфер вырос до рекордных 2,24 трлн руб.",
+     "why": "Рост цен не компенсирует падение переработки из-за атак дронов; добыча в 2026 г. упадёт на 3% до 494 млн т. Давление на субсидии и внутренний рынок топлива.",
      "regions": [
-      "Россия"
+      "РФ"
      ],
      "products": [
-      "Сера",
-      "Серная кислота",
-      "Фосфорные удобрения"
+      "Нефть",
+      "Топливо"
      ],
-     "source_name": "ТАСС",
-     "source_url": "https://tass.ru/ekonomika/28445523",
-     "event_date": "2026-12-22"
+     "source_name": "OilPrice",
+     "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html"
     }
    ]
   }
@@ -230,7 +183,7 @@
    "name": "Китай",
    "bullets": [
     {
-     "text": "PetroChina вложит около $6,3 млрд в два этан- и пропан-этиленовых завода по 1 млн т/год до 2030 г. на фоне глобального избытка мощностей.",
+     "text": "PetroChina вложит около $6,3 млрд в два этан- и пропан-этиленовых комплекса по 1 млн т/год до 2030 г. на фоне глобального избытка мощностей.",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/PetroChina-Bets-63-Billion-on-Ethylene-Despite-Global-Supply-Glut.html",
      "pub_date": "2026-11-30"
     }
@@ -240,20 +193,15 @@
    "name": "ЛатАм",
    "bullets": [
     {
-     "text": "Petrobras представила крупнейший за десятилетие инвестплан 2027–2031 гг. (~$122 млрд), в основном на добычу; химии в плане почти нет.",
-     "url": "https://oilprice.com/Energy/Crude-Oil/Petrobras-Unveils-Its-Biggest-Investment-Plan-in-More-Than-a-Decade.html",
-     "pub_date": "2026-12-09"
+     "text": "Pampa Energía закрыла финансирование уреиного комплекса Fertil Pampa (Баия-Бланка): ~$800 млн от IDB Invest, мощность ~2,1 млн т/год, около 65% пойдёт на региональные рынки.",
+     "url": "https://www.worldfertilizer.com/project-news/18122026/argentinian-fertilizer-project-receives-us800-million-in-funding/",
+     "pub_date": "2026-12-18"
     }
    ]
   },
   {
    "name": "Африка",
    "bullets": [
-    {
-     "text": "Dangote Group планирует до $68 млрд инвестиций в Африке, около $7,5 млрд — на расширение удобрений.",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Group-Plans-68-Billion-Expansion-in-Africa.html",
-     "pub_date": "2026-12-09"
-    },
     {
      "text": "Нигерия приняла FID по плавучему СПГ на $2,5 млрд (1,5 млн т СПГ и 300 тыс. т NGL в год); первый газ — 2 кв. 2031.",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Bets-25-Billion-on-Turning-Wasted-Gas-Into-Exports.html",
@@ -265,9 +213,9 @@
    "name": "MENA",
    "bullets": [
     {
-     "text": "Хуситы и Иран продолжают атаки на саудовскую энергетику и танкеры; экспорт нефти КСА в октябре — максимум за 8 месяцев (6,27 млн барр./сут).",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
-     "pub_date": "2026-12-21"
+     "text": "SABIC закрыла продажу европейского нефтехимического бизнеса AEQUITA за $500 млн EV; структура даёт ~$1,4 млрд операционных убытков в год, а с августа компания вывела из портфеля и инженерные термопласты (сумма двух сделок — $950 млн).",
+     "url": "https://chemanager-online.com/en/news/sabic-closes-500m-sale-of-european-petrochemicals-unit-to-aequita",
+     "pub_date": "2026-12-07"
     }
    ]
   },
@@ -275,9 +223,9 @@
    "name": "Европа",
    "bullets": [
     {
-     "text": "Газ в ЕС дешевеет на притоке СПГ, но хранилища заполнены лишь на 55–56%, цены вдвое выше прошлогодних.",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html",
-     "pub_date": "2026-12-22"
+     "text": "Газ в ЕС в декабре дешевел при почти рекордном импорте СПГ, но запасы к концу марта могут упасть до рекордных ~16% (Timera).",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Slide-as-LNG-Imports-Near-Record-Highs.html",
+     "pub_date": "2026-12-11"
     }
    ]
   },
@@ -285,9 +233,9 @@
    "name": "Сев. Америка",
    "bullets": [
     {
-     "text": "TotalEnergies вошла в расширение Rio Grande LNG (3 линии по 6 млн т/год), FID — во 2 пол. 2027 г.",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/TotalEnergies-Bets-on-US-LNG-Exports-with-Rio-Grande-Expansion.html",
-     "pub_date": "2026-12-18"
+     "text": "Пожар в северной части комплекса LyondellBasell Channelview (Хьюстон): этилен, пропилен, бутадиен, бензол; пострадавших нет, влияние на выпуск не раскрыто.",
+     "url": "https://oilprice.com/Company-News/Fire-Erupts-at-LyondellBasells-Massive-Texas-Petrochemical-Complex.html",
+     "pub_date": "2026-12-16"
     }
    ]
   }

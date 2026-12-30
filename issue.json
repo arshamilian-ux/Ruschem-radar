@@ -1,41 +1,56 @@
 {
- "date_iso":"2026-12-29",
- "annotation":"Рынок входит в последние дни года в режиме ожидания: Brent держится около $91 и идёт к крупнейшему годовому росту с 2021 г., а Вашингтон предлагает вернуться к прямым переговорам с Ираном, которые Тегеран пока отвергает. Ирак переложил риски отгрузок через Ормуз на покупателей, что грозит углублением дисконтов на его нефть. В Европе газ торгуется у четырёхмесячного минимума на рекордном притоке СПГ, но хранилища заполнены лишь на 55%, а в Германии — на 45%.",
+ "date_iso":"2026-12-30",
+ "annotation":"Год заканчивается под ударами в Ормузском проливе: к 29 декабря зафиксирован рекорд атак на суда за 2026 г., поражён ещё один катарский СПГ-танкер, а Иран отвергает переговоры. Brent держится около $89–91, а российская нефть уже торгуется ниже $50 из-за рекордных дисконтов, что давит на бюджетную выручку и экономику нефтепереработки. Хуситы сообщают о крупных жертвах после удара по порту Моха на Красном море, усиливая риски запасного маршрута саудовского экспорта.",
  "regions_line":"Китай · ЛатАм · Африка · MENA + ЕС/США",
  "ticker":[
-  {"k":"Brent","v":"~$90,8","d":"→ без существенных изменений","dir":"flat","pub_date":"2026-12-28"},
-  {"k":"Газ TTF","v":"~€64,8","d":"▲ +1,5% за сутки, у минимума с августа","dir":"flat","pub_date":"2026-12-28"}
+  {"k":"Brent","v":"~$89","d":"▼ −2% к утру 29.12 ($91,2)","dir":"down","pub_date":"2026-12-29"},
+  {"k":"Атаки у Ормуза","v":"43 за декабрь","d":"▲ максимум 2026 г. (UKMTO)","dir":"up","pub_date":"2026-12-29"}
  ],
  "sections":[
-  {"id":"urgent","items":[]},
+  {"id":"urgent","items":[
+   {"impact":"hi","dirs":["Газ ↑ риск","Логистика ↑ риск"],"update":true,"pub_date":"2026-12-29",
+    "title":"Ещё один катарский СПГ-танкер, Bu Samra, поврежден в Ормузском проливе",
+    "why":"Qatar Gas Transport подтвердила повреждение судна неопознанными объектами, экипаж не пострадал. Параллельно КСИР заявил, что ещё три танкера подорвались на минах; по оценке JMIC, в проливе поражены до 16 судов. Катарский СПГ остаётся под угрозой, что поддерживает газ, аммиак, метанол и азотные удобрения.",
+    "regions":["MENA","Европа"],"products":["СПГ","Аммиак · карбамид","Метанол"],
+    "source_name":"Oilprice.com","source_url":"https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html"}
+  ]},
   {"id":"geo","items":[
-   {"impact":"med","dirs":["Логистика ↑ риск","Дисконты ↑"],"update":false,"pub_date":"2026-12-28",
-    "title":"Ирак переводит продажи нефти на поставку в порту: покупатели сами несут риски и расходы на проход через Ормуз",
-    "why":"SOMO требует от покупателей находить безопасные маршруты вне Ормузского пролива и оплачивать страховку и фрахт. На фоне продолжающихся атак на суда Ирак уже вынужден давать скидки, и дисконт может вырасти; рост добычи с ~4 до 8–10 млн б/с Багдад планирует за шесть лет.",
-    "regions":["MENA","Азия"],"products":["Нефть"],
-    "source_name":"OilPrice (по Kurdistan24)","source_url":"https://oilprice.com/Latest-Energy-News/World-News/Iraq-Shifts-the-Risks-of-Hormuz-Oil-Shipments-to-Buyers.html"}
+   {"impact":"med","dirs":["Логистика ↑ риск"],"update":false,"pub_date":"2026-12-29","event_date":"2026-12-28",
+    "title":"Хуситы: удар саудовской коалиции по порту Моха на Красном море, не менее 35 погибших",
+    "why":"Заявление хуситов, независимо не подтверждено. Эскалация вокруг Красного моря повышает риск для запасного маршрута саудовского экспорта через Янбу в обход Ормуза.",
+    "regions":["MENA"],"products":["Нефть","Контейнерные перевозки"],
+    "source_name":"Oilprice.com / NYT","source_url":"https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html"},
+   {"impact":"med","dirs":["Логистика ↑ издержки"],"update":false,"pub_date":"2026-12-29",
+    "title":"Ирак вывозит нефть в обход Ормуза: груз Basrah Heavy на танкере Minerva Pelagia ушёл из сирийского Тартуса",
+    "why":"Нефть доставлена в Сирию автоцистернами; это уже второй такой рейс. Багдад ищет альтернативы Ормузу на фоне растущих атак, но объёмы сухопутного маршрута малы.",
+    "regions":["MENA"],"products":["Нефть"],
+    "source_name":"Oilprice.com / Bloomberg","source_url":"https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html"}
   ]},
-  {"id":"capacity","items":[]},
+  {"id":"capacity","items":[
+   {"impact":"watch","dirs":["Сырьё: локальная нефть ↑"],"update":false,"pub_date":"2026-12-29",
+    "title":"НПЗ Dangote в ноябре сократил импортную нефть на 47% до 63,1 тыс. б/с: доля местной нефти — 91,4%",
+    "why":"Крупнейший африканский НПЗ с нефтехимическим потенциалом переориентируется на нигерийское сырьё (данные NMDPRA), снижая зависимость от импорта на фоне перебоев в Заливе.",
+    "regions":["Африка"],"products":["Нефтепереработка"],
+    "source_name":"Oilprice.com / NMDPRA","source_url":"https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-Increasingly-Relies-on-Domestic-Nigerian-Crude.html"}
+  ]},
   {"id":"reg","items":[]},
-  {"id":"energy","items":[
-   {"impact":"med","dirs":["Нефть →","Риск ↑"],"update":false,"pub_date":"2026-12-27",
-    "title":"Нефть стоит на месте: Вэнс предложил возобновить прямые переговоры с Ираном, Тегеран отвечает отказом",
-    "why":"Brent ~$90,75, WTI ~$81; по итогам года — крупнейший рост с 2021 г. Глава МИД Ирана Аракчи заявил об отсутствии «серьёзного переговорного трека» и выдвинул семь условий, а атаки на суда в Заливе и Саудовской Аравии продолжаются.",
-    "regions":["MENA","США"],"products":["Нефть"],
-    "source_name":"OilPrice","source_url":"https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html"},
-   {"impact":"med","dirs":["Газ ↓","Запасы ↓"],"update":false,"pub_date":"2026-12-28",
-    "title":"Газ в Европе у четырёхмесячного минимума: TTF ~€64,8/МВт·ч на рекордных поставках американского СПГ",
-    "why":"Хранилища ЕС заполнены на 54,8%, в Германии — на 45,4% (почти на 20 п.п. ниже пятилетней нормы 73%). Timera Energy предупреждает, что к концу марта запасы могут опуститься ниже 15 млрд куб. м — риск для азотной химии при похолодании.",
-    "regions":["Европа"],"products":["Газ","Аммиак · карбамид"],
-    "source_name":"OilPrice","source_url":"https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-Stock-Draws-Slow.html"}
-  ]},
-  {"id":"ru","items":[]}
+  {"id":"energy","items":[]},
+  {"id":"ru","items":[
+   {"impact":"med","dirs":["Выручка ↓","Дисконты ↑"],"update":false,"pub_date":"2026-12-29",
+    "title":"Часть российской нефти продаётся дешевле $50 за баррель при Brent около $90",
+    "why":"Дисконты достигли рекордов, нефтегазовые доходы бюджета РФ идут к минимуму с 2020 г. Снижает маржу экспортёров и давит на финансирование отрасли.",
+    "regions":["Россия"],"products":["Нефть"],
+    "source_name":"Oilprice.com","source_url":"https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html"}
+  ]}
  ],
  "regions_cards":[
   {"name":"Китай","bullets":[]},
   {"name":"ЛатАм","bullets":[]},
-  {"name":"Африка","bullets":[]},
-  {"name":"MENA","bullets":[]},
+  {"name":"Африка","bullets":[
+   {"text":"НПЗ Dangote в ноябре нарастил долю местной нефти до 91,4%, импорт сырья упал на 47%.","url":"https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-Increasingly-Relies-on-Domestic-Nigerian-Crude.html","pub_date":"2026-12-29"}]},
+  {"name":"MENA","bullets":[
+   {"text":"Катарский СПГ-танкер Bu Samra поврежден в Ормузе; в проливе поражены до 16 судов с начала декабря.","url":"https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html","pub_date":"2026-12-29"},
+   {"text":"Ирак вывозит часть нефти через Сирию автоцистернами в обход Ормуза.","url":"https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html","pub_date":"2026-12-29"}]},
   {"name":"Европа","bullets":[]},
   {"name":"Сев. Америка","bullets":[]}
  ]
